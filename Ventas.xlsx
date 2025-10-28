@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+  <Worksheet ss:Name="Ventas">
+    <Table>
+      <Row>
+        <Cell><Data ss:Type="String">ID_venta</Data></Cell>
+        <Cell><Data ss:Type="String">Producto vendido</Data></Cell>
+        <Cell><Data ss:Type="String">Precio Unitario</Data></Cell>
+        <Cell><Data ss:Type="String">Cantidad</Data></Cell>
+        <Cell><Data ss:Type="String">Venta Total</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">1</Data></Cell>
+        <Cell><Data ss:Type="String">Lápiz</Data></Cell>
+        <Cell><Data ss:Type="Number">0.5</Data></Cell>
+        <Cell><Data ss:Type="Number">10</Data></Cell>
+        <Cell ss:Formula="=C2*D2"/>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">2</Data></Cell>
+        <Cell><Data ss:Type="String">Cuaderno</Data></Cell>
+        <Cell><Data ss:Type="Number">2.0</Data></Cell>
+        <Cell><Data ss:Type="Number">5</Data></Cell>
+        <Cell ss:Formula="=C3*D3"/>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="Number">3</Data></Cell>
+        <Cell><Data ss:Type="String">Bolígrafo</Data></Cell>
+        <Cell><Data ss:Type="Number">1.2</Data></Cell>
+        <Cell><Data ss:Type="Number">8</Data></Cell>
+        <Cell ss:Formula="=C4*D4"/>
+      </Row>
+    </Table>
+  </Worksheet>
+</Workbook>
